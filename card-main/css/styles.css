@@ -6,6 +6,16 @@
     --color-grey-700: hsl(0, 0%, 20%);
     --color-grey-800: hsl(0, 0%, 12%);
     --color-grey-900: hsl(0, 0%, 8%);
+    --spacing-10: 10px;
+    --spacing-20: 20px;
+    --spacing-30: 30px;
+}
+
+/* Rese CSS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
 body {
@@ -14,23 +24,68 @@ body {
 
 .container {
     background-color: var(--color-grey-800);
-    color: lightblue;
-    width: 300px;
+    color: var(--color-white);
+    width: 500px;
+    border-radius: 10px;
     text-align: center;
-    border-radius: 5px;
-    margin: auto;
+    font-family: "Inter", sans-serif;
+    padding: var(--spacing-30);
+    margin:var(--spacing-10) auto;
 }
 
 .container img {
-        border-radius: 50%;
-        border: 2px solid var(--color-white);
-        transition: .6s;
+    border-radius: 50%;
+    border: 3px solid var(--color-white);
+    transition: .6s;
 }
+
 .container:hover img {
     border-color: var(--color-green);
     scale: 1.1;
 }
 
-.container h2{
+.container h1 {
+    font-size: 38px;
+    font-weight: 300;
+}
+
+.container h2 {
     color: var(--color-green);
+    font-size: 26px;
+    font-weight: 200;
+    margin-block: var(--spacing-10);
+}
+
+.container p {
+    font-size: 13px;
+    font-weight: 200;
+    margin-bottom: var(--spacing-10);
+}
+
+.social {
+    list-style: none;
+}
+
+.social li {
+    background-color: var(--color-grey-700);
+    margin-block:var(--spacing-10);
+    padding-block: var(--spacing-10);
+    border-radius: 8px;
+    transition: .5s;
+}
+
+.social li:hover{
+    background-color: var(--color-green);
+}
+
+.social li:hover a{
+    color: var(--color-grey-900);
+}
+
+.social a {
+    color: var(--color-white);
+    text-decoration: none;
+    font-weight: 600;
+    display: block;
+
 }
